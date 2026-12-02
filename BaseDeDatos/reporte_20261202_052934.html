@@ -1,0 +1,40 @@
+﻿<!DOCTYPE html><html lang='es'><head><meta charset='utf-8'><title>Reporte de alumnos</title><style>
+@page{size:landscape;margin:12mm}
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font-family:'Segoe UI',Arial,sans-serif;background:#FFF7F6;color:#5C3D4E;margin:30px}
+header{background:#E8C4C9;border-bottom:5px solid #A85D6E;border-radius:12px;padding:18px 24px}
+h1{margin:0}h2{color:#8E5F7F;margin-top:28px}
+.tarjetas{display:flex;gap:12px;margin-top:18px}
+.tarjeta{flex:1;background:#fff;border:1px solid #E8C4C9;border-radius:12px;padding:12px 16px}
+.tarjeta b{display:block;font-size:26px;color:#A85D6E}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:13px}
+th{background:#8E5F7F;color:#fff;text-align:left;padding:8px}
+td{padding:7px 8px;border-bottom:1px solid #F0DADD}tr:nth-child(even) td{background:#FBEDEF}
+button{margin-top:20px;background:#A85D6E;color:#fff;border:0;border-radius:8px;padding:10px 18px;cursor:pointer}
+@media print{button{display:none}body{margin:0}}
+</style></head><body>
+<header><h1>Reporte de alumnos</h1><div>Generado el 2 de diciembre de 2026, 05:29</div></header>
+<div class='tarjetas'>
+<div class='tarjeta'>Alumnos<b>7</b></div>
+<div class='tarjeta'>Promedio general<b>88.71</b></div>
+<div class='tarjeta'>Regulares<b>3</b></div>
+<div class='tarjeta'>Irregulares<b>4</b></div>
+</div>
+<h2>Resumen por carrera</h2><table><tr><th>Carrera</th><th>Alumnos</th><th>Promedio</th><th>Irregulares</th></tr>
+<tr><td>Administracion</td><td>1</td><td>91.00</td><td>0</td></tr>
+<tr><td>Administraci&#243;n</td><td>1</td><td>96.00</td><td>1</td></tr>
+<tr><td>Informatica</td><td>2</td><td>89.00</td><td>1</td></tr>
+<tr><td>Mecatronica</td><td>1</td><td>86.00</td><td>1</td></tr>
+<tr><td>tic</td><td>1</td><td>78.00</td><td>1</td></tr>
+<tr><td>TICS</td><td>1</td><td>92.00</td><td>0</td></tr>
+</table>
+<h2>Lista de alumnos</h2><table><tr>
+<th>Núm. control</th><th>Nombre</th><th>Apellido</th><th>Edad</th><th>Correo</th><th>Carrera</th><th>Universidad</th><th>Semestre</th><th>Promedio</th><th>Aprobadas</th><th>Reprobadas</th><th>Situación</th></tr>
+<tr><td>233545</td><td>Alondra</td><td>Mu&#241;oz</td><td>21</td><td>alo@gmail.co</td><td>tic</td><td>tecnm</td><td>5</td><td>78</td><td>7</td><td>1</td><td>Irregular</td></tr>
+<tr><td>233546</td><td>Carlos</td><td>Hernandez</td><td>20</td><td>carlos.h@gmail.com</td><td>TICS</td><td>Tecnologico De Apizaco</td><td>3</td><td>92</td><td>12</td><td>0</td><td>Regular</td></tr>
+<tr><td>2333551</td><td>Sofia</td><td>Perez</td><td>19</td><td>sofia.p@gmail.com</td><td>Administracion</td><td>UATx</td><td>2</td><td>91</td><td>9</td><td>0</td><td>Regular</td></tr>
+<tr><td>233553</td><td>Miguel</td><td>Flores</td><td>25</td><td>miguel.f@gmai.com</td><td>Informatica</td><td>UATx</td><td>6</td><td>84</td><td>10</td><td>2</td><td>Irregular</td></tr>
+<tr><td>233558</td><td>Andres</td><td>Vazquez</td><td>22</td><td>andres.v@gmail.com</td><td>Mecatronica</td><td>IPN</td><td>6</td><td>86</td><td>15</td><td>2</td><td>Irregular</td></tr>
+<tr><td>233559</td><td>Lucia</td><td>Jimenez</td><td>19</td><td>lucia.j@gmail.com</td><td>Informatica</td><td>UTP</td><td>2</td><td>94</td><td>8</td><td>0</td><td>Regular</td></tr>
+<tr><td>163702082546</td><td>Karla Daniela</td><td>Gomez Garcia</td><td>24</td><td>Kar_1408@gmail.com</td><td>Administraci&#243;n</td><td>ITA</td><td>4</td><td>96</td><td>28</td><td>1</td><td>Irregular</td></tr>
+</table><button onclick='window.print()'>Imprimir / Guardar como PDF</button></body></html>
